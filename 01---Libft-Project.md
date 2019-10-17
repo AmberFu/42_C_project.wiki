@@ -4,7 +4,7 @@
 
 下面依難易度跟概念區分成十類，每一個 function 會有一些基本概念的說明或參考資源，並且有 main file 提供測試。
 
-> 01 - 基本輸出： ft_putchar, ft_putstr, ft_putnbr, ft_putchar_fd, ft_putstr_fd, ft_putnbr_fd
+> 01 - 基本輸出： [ft_putchar](https://github.com/AmberFu/42_C_project/wiki/Libft---01---ft_putchar), ft_putstr, ft_putnbr, ft_putchar_fd, ft_putstr_fd, ft_putnbr_fd
 >
 > 02 - 基礎判斷： ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint
 >
