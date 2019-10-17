@@ -4,7 +4,7 @@
 
 因此在寫完三個 project 後先把目前學習到的東西紀錄下來。
 
-### 01 - [LIBFT]()
+### 01 - [LIBFT](https://github.com/AmberFu/42_C_project/wiki/01---Libft-Project)
 
 
 
