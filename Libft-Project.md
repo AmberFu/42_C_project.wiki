@@ -1,4 +1,4 @@
-[Project 要求](https://github.com/AmberFu/42_C_project/blob/master/libft.en.pdf)
+[Project 指示](https://github.com/AmberFu/42_C_project/blob/master/libft.en.pdf)
 
 這個 project 透過重新實現 standard library 學習基本 I/O, pointer 跟記憶體與字串處理。
 
