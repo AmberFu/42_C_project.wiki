@@ -1,8 +1,12 @@
 [Project 指示](https://github.com/AmberFu/42_C_project/blob/master/libft.en.pdf)
 
-這個 project 透過重新實現 standard library 學習基本 I/O, pointer 跟記憶體與字串處理。
+透過重新實現 standard library 學習基本 I/O, pointer 跟記憶體與字串處理。
 
 下面依難易度跟概念區分成十類，每一個 function 會有一些基本概念的說明或參考資源，並且有 main file 提供測試。
+
+每個 function 都有規定能夠使用的 function: write, malloc, free, ect
+
+迴圈只能使用 while loop ，並且有嚴格的格式撰寫規定(norminette): 一個 function 最多 25 行,最多只能有 5 個變數跟 4 個 parameter...
 
 > 01 - 基本輸出： [ft_putchar](https://github.com/AmberFu/42_C_project/wiki/Libft---01---ft_putchar), ft_putstr, ft_putnbr, ft_putchar_fd, ft_putstr_fd, ft_putnbr_fd
 >
