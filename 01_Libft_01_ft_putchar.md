@@ -3,7 +3,7 @@
 > write function: [`man 2 write`](https://linux.die.net/man/2/write)
 >
 
-### write function - `ssize_t **write**(int fd, const void *buf, size_t count);`
+### `ssize_t **write**(int fd, const void *buf, size_t count);`
 
 > int fd: file descriptor, 1 is std out
 >
